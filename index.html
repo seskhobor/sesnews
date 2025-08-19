@@ -1,0 +1,157 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সেশনিউজ - সর্বশেষ খবর</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="top-bar">
+            <div class="logo">সেশনিউজ</div>
+            <div class="date-time">
+                <span><i class="fas fa-calendar-alt"></i> ১৬ আগস্ট, ২০২৫</span>
+                <span><i class="fas fa-clock"></i> ০৩:৪৫ PM</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="খবর খুঁজুন...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="active">জাতীয়</a>
+            <a href="#">আন্তর্জাতিক</a>
+            <a href="#">খেলা</a>
+            <a href="#">বিনোদন</a>
+            <a href="#">চাকরি</a>
+            <a href="#">জীবনধারা</a>
+            <a href="#">অর্থনীতি</a>
+            <a href="#">প্রযুক্তি</a>
+        </div>
+    </nav>
+    
+    <!-- Breaking News -->
+    <div class="breaking-news">
+        <div class="breaking-news-container">
+            <div class="breaking-label">ব্রেকিং নিউজ:</div>
+            <div class="breaking-content">
+                <div class="breaking-scroll">
+                    জাতীয় বাজেট ঘোষণা: নতুন আয়কর কাঠামো প্রণয়ন, করমুক্ত আয়ের সীমা ৪ লাখ টাকা করা হয়েছে। করোনা পরিস্থিতি নিয়ে বিশেষ সতর্কতা জারি। বাংলাদেশ ক্রিকেট দলের দক্ষিণ আফ্রিকা সফরে জয়।
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <main>
+            <!-- National News -->
+            <section>
+                <h2 class="section-title">জাতীয়</h2>
+                <div class="news-grid" id="national-news">
+                    <!-- News cards will be dynamically inserted here -->
+                </div>
+            </section>
+            
+            <!-- International News -->
+            <section>
+                <h2 class="section-title">আন্তর্জাতিক</h2>
+                <div class="news-grid" id="international-news">
+                    <!-- News cards will be dynamically inserted here -->
+                </div>
+            </section>
+            
+            <!-- Sports News -->
+            <section>
+                <h2 class="section-title">খেলা</h2>
+                <div class="news-grid" id="sports-news">
+                    <!-- News cards will be dynamically inserted here -->
+                </div>
+            </section>
+        </main>
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="popular-news">
+                <h3 class="sidebar-title">জনপ্রিয় খবর</h3>
+                <!-- Popular news items will be dynamically inserted here -->
+            </div>
+            
+            <div class="categories">
+                <h3 class="sidebar-title">ক্যাটাগরি</h3>
+                <ul class="category-list">
+                    <li><a href="#">জাতীয় <span>২৫</span></a></li>
+                    <li><a href="#">আন্তর্জাতিক <span>১৮</span></a></li>
+                    <li><a href="#">খেলা <span>৩২</span></a></li>
+                    <li><a href="#">বিনোদন <span>২১</span></a></li>
+                    <li><a href="#">চাকরি <span>১৫</span></a></li>
+                    <li><a href="#">জীবনধারা <span>১২</span></a></li>
+                    <li><a href="#">অর্থনীতি <span>১৭</span></a></li>
+                    <li><a href="#">প্রযুক্তি <span>২০</span></a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>সেশনিউজ</h3>
+                <p>সর্বশেষ খবর, বাংলার প্রথম পছন্দ। আমরা আপনাকে নিয়ে আসছি বিশ্বস্ত ও সময়োপযোগী সংবাদ।</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>লিংক</h3>
+                <ul class="footer-links">
+                    <li><a href="#">প্রথম পাতা</a></li>
+                    <li><a href="#">আমাদের সম্পর্কে</a></li>
+                    <li><a href="#">যোগাযোগ</a></li>
+                    <li><a href="#">গোপনীয়তা নীতি</a></li>
+                    <li><a href="#">শর্তাবলী</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>ক্যাটাগরি</h3>
+                <ul class="footer-links">
+                    <li><a href="#">জাতীয়</a></li>
+                    <li><a href="#">আন্তর্জাতিক</a></li>
+                    <li><a href="#">খেলা</a></li>
+                    <li><a href="#">বিনোদন</a></li>
+                    <li><a href="#">চাকরি</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>যোগাযোগ</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> ১২৩ প্রেস ক্লাব রোড, ঢাকা</li>
+                    <li><i class="fas fa-phone"></i> +৮৮০ ১৯১২ ৩৪৫৬৭৮</li>
+                    <li><i class="fas fa-envelope"></i> info@sesnews.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; ২০২৫ সেশনিউজ। সর্বস্বত্ব সংরক্ষিত।
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
