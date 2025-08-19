@@ -1,17 +1,12 @@
-# SesNews
+# SesNews (Final API Version)
 
-বাংলা নিউজ ওয়েবসাইট (Static)
+এই প্রজেক্টে নিউজ ডেটা সরাসরি Google Apps Script Web App API থেকে লাইভ লোড হয়।
 
-## ফোল্ডার স্ট্রাকচার
+## সেটআপ ধাপ
 
-- `index.html` → হোমপেজ
-- `news.html` → নিউজ ডিটেইল
-- `assets/css/style.css` → CSS
-- `assets/js/app.js` → JavaScript (ডাইনামিক কন্টেন্ট লোড করে)
-- `assets/data/news.json` → নিউজ ডেটা
+1. Google Form → Google Sheet → Apps Script এ `doGet()` কোড বসান।
+2. Apps Script → Deploy → Web App → Anyone (public) করুন।
+3. প্রাপ্ত URL `app.js` ফাইলে `API_URL` এ বসান। (এখানে ইতিমধ্যেই বসানো আছে)
+4. GitHub Pages এ সাইট আপলোড করুন।
 
-## ব্যবহারের নিয়ম
-
-1. GitHub এ আপলোড করুন।
-2. Repository Settings → Pages → Branch: main → Save.
-3. তারপর `https://your-username.github.io/sesnews/` লিংক থেকে ওয়েবসাইট চলবে।
+এখন নতুন ফর্ম সাবমিশন হলে নিউজ স্বয়ংক্রিয়ভাবে ওয়েবসাইটে আপডেট হবে। 🎉

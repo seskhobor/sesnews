@@ -1,9 +1,12 @@
 
 // File: assets/js/app.js
 
+// Google Apps Script Web App API URL
+const API_URL = "https://script.google.com/macros/s/AKfycbxrKEgTVusr5tKqjkO006HODUmJxgFnOpysoZIyAYkWbuD2bGuWPnqiQaBlB-QLNE48/exec";
+
 async function loadNews() {
     try {
-        const response = await fetch("assets/data/news.json");
+        const response = await fetch(API_URL);
         const newsData = await response.json();
 
         const nationalContainer = document.getElementById("national-news");
@@ -13,6 +16,7 @@ async function loadNews() {
 
         newsData.forEach(news => {
             const card = createNewsCard(news);
+
             if (news.category === "জাতীয়" && nationalContainer) {
                 nationalContainer.appendChild(card);
             } else if (news.category === "আন্তর্জাতিক" && internationalContainer) {
@@ -78,7 +82,7 @@ async function loadNewsDetail() {
 
         if (!newsId) return;
 
-        const response = await fetch("assets/data/news.json");
+        const response = await fetch(API_URL);
         const newsData = await response.json();
         const news = newsData.find(item => item.id == newsId);
 
