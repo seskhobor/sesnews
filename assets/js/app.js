@@ -2,7 +2,7 @@
 // File: assets/js/app.js
 
 // Google Apps Script Web App API URL
-const API_URL = "https://script.google.com/macros/s/AKfycbxrKEgTVusr5tKqjkO006HODUmJxgFnOpysoZIyAYkWbuD2bGuWPnqiQaBlB-QLNE48/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzyfj7Q18NpyyGiSEACTuTpFhDlCU7zIYOTHsBMDFOVai0tNhJW6ntXNM8eWHEJtQHa/exec";
 
 async function loadNews() {
     try {
